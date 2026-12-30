@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
